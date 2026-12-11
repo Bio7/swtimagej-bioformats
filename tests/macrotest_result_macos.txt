@@ -1,0 +1,17 @@
+default series1 | multi&sizeX=400&sizeY=300&sizeZ=6&sizeC=3&sizeT=4&pixelType=uint16&series=4.fake - multi | 400x300 c3 z6 t4 bits16 composite
+series 2+4 | multi&sizeX=400&sizeY=300&sizeZ=6&sizeC=3&sizeT=4&pixelType=uint16&series=4.fake - multi 2 | 400x300 c3 z6 t4 bits16 color
+series 2+4 | multi&sizeX=400&sizeY=300&sizeZ=6&sizeC=3&sizeT=4&pixelType=uint16&series=4.fake - multi 4 | 400x300 c3 z6 t4 bits16 color
+range+crop s2 | multi&sizeX=400&sizeY=300&sizeZ=6&sizeC=3&sizeT=4&pixelType=uint16&series=4.fake - multi 2 | 200x100 c2 z3 t2 bits16 grayscale
+split channels | multi&sizeX=400&sizeY=300&sizeZ=6&sizeC=3&sizeT=4&pixelType=uint16&series=4.fake - multi - C=0 | 400x300 c1 z6 t4 bits16
+split channels | multi&sizeX=400&sizeY=300&sizeZ=6&sizeC=3&sizeT=4&pixelType=uint16&series=4.fake - multi - C=1 | 400x300 c1 z6 t4 bits16
+split channels | multi&sizeX=400&sizeY=300&sizeZ=6&sizeC=3&sizeT=4&pixelType=uint16&series=4.fake - multi - C=2 | 400x300 c1 z6 t4 bits16
+virtual | multi&sizeX=400&sizeY=300&sizeZ=6&sizeC=3&sizeT=4&pixelType=uint16&series=4.fake - multi | 400x300 c3 z6 t4 bits16 grayscale virtual
+standard XYZTC | multi&sizeX=400&sizeY=300&sizeZ=6&sizeC=3&sizeT=4&pixelType=uint16&series=4.fake - multi | 400x300 c3 z6 t4 bits16
+all+concat | multi&sizeX=400&sizeY=300&sizeZ=6&sizeC=3&sizeT=4&pixelType=uint16&series=4.fake - multi | 400x300 c3 z6 t16 bits16 grayscale
+rgb default | rgb&sizeX=640&sizeY=480&sizeC=3&rgb=3&pixelType=uint8.fake | 640x480 c3 z1 t1 bits8 composite
+roi manager count 6
+first roi type 1
+rois manager | rois&sizeX=512&sizeY=512&sizeC=2&pixelType=uint8&rectangles=3&ellipses=2&polygons=1.fake | 512x512 c2 z1 t1 bits8 composite
+rois overlay | rois&sizeX=512&sizeY=512&sizeC=2&pixelType=uint8&rectangles=3&ellipses=2&polygons=1.fake | 512x512 c2 z1 t1 bits8 composite overlay 6
+metadata only: images 0
+MACROTEST DONE

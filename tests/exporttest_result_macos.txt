@@ -1,0 +1,16 @@
+pixel orig 123
+reopen ome.tif LZW | 400x300 c3 z6 t4 bits16 composite
+calib 0.25 microns | ch2 lut max 0,255,0
+pixel 123
+split channels | files 4: a.ome.tif b_C0.ome.tif b_C1.ome.tif 
+split channels again (overwrite) | files 4: a.ome.tif b_C0.ome.tif b_C1.ome.tif 
+reopen b_C0 | 400x300 c1 z6 t4 bits16
+rois before export 6
+rois after reimport 6
+reopen rgb | 64x48 c3 z1 t1 bits8 composite
+reopen float ics | 64x48 c1 z2 t1 bits32
+png planes 1
+EXPORTTEST DONE
+jpeg files 6: q_Z0_T0.jpg q_Z0_T1.jpg q_Z0_T2.jpg q_Z1_T0.jpg q_Z1_T1.jpg q_Z1_T2.jpg 
+reopen q_Z1_T2 64x48 z1 t1
+EXPORTTEST DONE
