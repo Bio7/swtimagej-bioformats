@@ -142,6 +142,8 @@ An interactive import is recorded with these keywords (*Plugins > Macros > Recor
 * Bio-Formats (GPL) is not shipped with it: the user downloads and installs it separately (download
   link and "Install Downloaded Jar..." in the plugin). The EPL-2.0 plugin contains no Bio-Formats
   code; it only calls it at runtime if it is installed.
+* This plugin is not affiliated with or endorsed by the Open Microscopy Environment (OME), the
+  developers of Bio-Formats. "Bio-Formats" is used only to name the library the plugin works with.
 
 ## Build
 
