@@ -9,6 +9,8 @@ An ImageJ plugin for SWTImageJ (and Bio7) with an SWT user interface for the
 
 **Bio-Formats is not included.** Bio-Formats is licensed under the GPL. The plugin looks for it
 at runtime and, if it is missing, explains where to get it and can install a downloaded jar.
+This plugin is not affiliated with or endorsed by the Open Microscopy Environment (OME), the
+developers of Bio-Formats; "Bio-Formats" only names the library it works with.
 
 ## Install
 
@@ -142,8 +144,6 @@ An interactive import is recorded with these keywords (*Plugins > Macros > Recor
 * Bio-Formats (GPL) is not shipped with it: the user downloads and installs it separately (download
   link and "Install Downloaded Jar..." in the plugin). The EPL-2.0 plugin contains no Bio-Formats
   code; it only calls it at runtime if it is installed.
-* This plugin is not affiliated with or endorsed by the Open Microscopy Environment (OME), the
-  developers of Bio-Formats. "Bio-Formats" is used only to name the library the plugin works with.
 
 ## Build
 
