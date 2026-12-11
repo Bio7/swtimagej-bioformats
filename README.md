@@ -1,8 +1,7 @@
 # Bio-Formats (SWT): an SWT importer for SWTImageJ
 
 An ImageJ plugin for SWTImageJ (and Bio7) with an SWT user interface for the
-[Bio-Formats](https://www.openmicroscopy.org/bio-formats/) importer: more than 160 file formats of
-microscopy and other imaging devices.
+[Bio-Formats](https://www.openmicroscopy.org/bio-formats/) importer
 
 **[User guide](docs/user-guide.md)** (installation, all dialogs with pictures, exporter, macros).
 
